@@ -3,5 +3,5 @@ A documentação do projeto EveryZ e de seus módulos primários será feita atr
 
 **Change Log**
 
-[[Novidades da versão 1.0|Whats-new-in-EveryZ-1.0]]
+[[Novidades da versão 1.0|Novidades-do-EveryZ-1.0]]
 
