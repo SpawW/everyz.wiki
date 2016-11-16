@@ -1,11 +1,27 @@
 # 1. Modificações
 ## 1.1. Interface totalmente redesenhada
-Todos os módulos do ZE (Zabbix Extras) e do Zab-Geo (Plugin de geolocalização) foram totalmente recodificados.
-Eles começaram o seu desenvolvimento em versões bastante antigas do Zabbix e, aproveitando a total recodificação do frontend do Zabbix, já era a hora disso acontecer (e já tinhamos que passar em todos os códigos mesmo para poder fazer eles funcionarem novamente no Zabbix 3.x.
+Todos os módulos do ZE (Zabbix Extras) e do Zab-Geo (Plugin de geolocalização) passaram por um processo de _refactory_.
 
-O módulo de geolocalização vem agora a resolver um problema antigo: a dependência do google maps. Agora ele suporta Xxxxxxxxx.
+Eles começaram o seu desenvolvimento em versões bastante antigas do Zabbix e, aproveitando a reescrita quase total do frontend do Zabbix (principalmente das funções internas), já era a hora disso acontecer (e já tinhamos que passar em todos os códigos mesmo para poder fazer eles funcionarem novamente no Zabbix 3.x.
+
+## 1.1 Zab-Geo
+
+O módulo de geolocalização vem agora a resolver um problema antigo: a dependência exclusiva do google maps. É fato que precisamos de uma ferramenta de apresentação de mapas para compor a nossa solução, entretanto, não é mais verdade que precisa ser exclusivamente a solução do google (por melhor que esta seja).
+
+Agora é possível selecionar qual tipo de mapa de fundo se adequa melhor aos requisitos do seu negócio.
 
 # 2. Adições
+## 2.1 Zab-Geo 
+
+Durante os anos de utilização deste plugin, como o esperado, a comunidade contribuiu com muidas dicas e pedidos de _new features_. Alguns deles puderam ser desenvolvidos, dentre eles:
+- Suporte a links
+- Suporte a apresentação de área de cobertura de antenas
+
+### 2.1.1 Links
+
+### 2.1.2 Área de cobertura
+
+
 
 # 3. Modulos descontinuados
 O desenvolvimento de software livre tem esta característica: surgem ideias maravilhosas, entretanto, muitas vezes fatores externos impedem que seus idealizadores continuem o desenvolvimento do software. 
