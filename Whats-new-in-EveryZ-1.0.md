@@ -1,3 +1,9 @@
+
+***
+> > Tanto o ``EveryZ 1.0`` quanto o ``Zabbix Extras 3.0`` não foram lançados ainda!
+
+***
+
 # 1. Modificações
 ## 1.1. Interface totalmente redesenhada
 Todos os módulos do ZE (Zabbix Extras) e do Zab-Geo (Plugin de geolocalização) passaram por um processo de _refactory_.
