@@ -6,7 +6,7 @@
 
 # 1. Modificações
 ## 1.1. Interface totalmente redesenhada
-Todos os módulos do ZE (Zabbix Extras) e do Zab-Geo (Plugin de geolocalização) passaram por um processo de _refactory_.
+Todos os módulos do ZE (Zabbix Extras) e o módulo Zab-Geo (Plugin de geolocalização) passaram por um processo de _refactory_.
 
 Eles começaram o seu desenvolvimento em versões bastante antigas do Zabbix e, aproveitando a reescrita quase total do frontend do Zabbix (principalmente das funções internas), já era a hora disso acontecer (e já tinhamos que passar em todos os códigos mesmo para poder fazer eles funcionarem novamente no Zabbix 3.x.
 
