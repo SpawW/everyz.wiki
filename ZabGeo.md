@@ -2,12 +2,12 @@
 
 **Como criar seu token para API do mapbox**
 
-    Acesse a URL http://www.mapbox.com;
-    Crie sua conta clicando em "Sign Up" e informe seus dados de usuário, conforme solicitado;
-    Após a criação da sua conta, na página principal do MapBox, clique em "Account";
-    Em configurações de sua conta, clique em "API access tokens" e depois em "Create a new token";
-    Forneça um nome de identificação para seu token, por exemplo: mytokenzabgeo e depois clique em "Generate".
-    Pronto, sua chave foi criada. Copie o token e configure o EveryZ.
+ Acesse a URL http://www.mapbox.com;
+ Crie sua conta clicando em "Sign Up" e informe seus dados de usuário, conforme solicitado;
+ Após a criação da sua conta, na página principal do MapBox, clique em "Account";
+ Em configurações de sua conta, clique em "API access tokens" e depois em "Create a new token";
+ Forneça um nome de identificação para seu token, por exemplo: mytokenzabgeo e depois clique em "Generate".
+ Pronto, sua chave foi criada. Copie o token e configure o EveryZ.
 
 **Configurando o Token no EveryZ**
 
