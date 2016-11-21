@@ -18,6 +18,9 @@
 
 Agora acesse o EveryZ, no menu Extras do Zabbix. Clique no widget Configuration, depois na opção Costumization cadastre o Token gerado no campo ZabGeo Token. 
 
+Obs: Plan Start permite 50.000 views/mês sem custos (50,000 map views/mo, for Public & free websites, mobile apps)
+
+
 
 
 
