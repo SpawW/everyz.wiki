@@ -11,7 +11,7 @@
 
 **Configurando o Token no EveryZ**
 
-    - Agora acesse o EveryZ, no menu Extras do Zabbix. Clique no widget Configuration, depois na opção Costumization cadastre o Token gerado no campo ZabGeo Token. 
+Agora acesse o EveryZ, no menu Extras do Zabbix. Clique no widget Configuration, depois na opção Costumization cadastre o Token gerado no campo ZabGeo Token. 
 
 
 
