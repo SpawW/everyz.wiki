@@ -24,7 +24,19 @@ Plan Start permite 50.000 views/mês sem custos (50,000 map views/mo, for Public
 MapBox tem estatísticas para você visualizar os views do token.
 
 
+**Ícones do ZagGeo**
 
+O ZagGeo permite que sejam utilizados ícone padronizados, através da configuração do campo de inventário "Type", associado ao mapeamento de ícones. 
+
+Por exemplo, para configurar ícones onde os hosts são associados ao Sistema Operacional, em "Type" informe o sistema operacional (Linux, Windows, etc), a seguir crie um mapeamento de imagens, onde o campo de inventário deverá ser "Type" e a expressão deve ser igual ao que foi preenchido no inventário do Host. Selecione o ícone correspondente.
+
+O ícone deve ser uma imagem no formato .png e ter tamanho padrão de 32x32 pixels.
+
+**Ícone padrão do ZabGeo**
+
+O ícone padrão do ZabGeo é o ZÉ (mascote do Zabbix-Extras), este será exibido quando a opção <manual> estiver selecionada. 
+
+Esta imagem será incluída nas imagens do Zabbix, durante a instalação do EveryZ, e será identificada como: zbxe_default_icon.
 
 
 
