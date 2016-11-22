@@ -28,7 +28,7 @@ MapBox tem estatísticas para você visualizar os views do token.
 
 O ZagGeo permite que sejam utilizados ícone padronizados, através da configuração do campo de inventário "Type", associado ao mapeamento de ícones. 
 
-Por exemplo, para configurar ícones onde os hosts são associados ao Sistema Operacional, em "Type" informe o sistema operacional (Linux, Windows, etc), a seguir crie um mapeamento de imagens, onde o campo de inventário deverá ser "Type" e a expressão deve ser igual ao que foi preenchido no inventário do Host. Selecione o ícone correspondente.
+Por exemplo, para configurar ícones onde os hosts são associados ao Sistema Operacional, em "Type" informe o sistema operacional (Linux, Windows, etc), a seguir crie um mapeamento de imagens, onde o campo de inventário deverá ser "Type" e a expressão deve ser igual ao que foi preenchido no inventário do Host, depois selecione a imagem para o ícone correspondente.
 
 O ícone deve ser uma imagem no formato .png e ter tamanho padrão de 32x32 pixels.
 
