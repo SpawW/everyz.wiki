@@ -8,11 +8,11 @@ Try in a test environment:
 
 **Data fields:**
 
-`host.host,host.name,interface.type,interface.ip,group.1,template.1,inventory.location_lat,inventory.location_lon,group.2`
+host.host,host.name,interface.type,interface.ip,group.1,template.1,inventory.location_lat,inventory.location_lon,group.2
 
 **Host data**
 
-`host01,Brasilia,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+host01,Brasilia,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
 
 host02,Brasilia2,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
 
@@ -31,7 +31,6 @@ host08,Brasilia5,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-4
 host09,Brasilia6,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
 
 host10,Brasilia7,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
-`
 
 
 After populate the fields and click on "Create hosts" is expected to:
