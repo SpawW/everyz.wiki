@@ -13,14 +13,23 @@ Try in a test environment:
 **Host data**
 
 `host01,Brasilia,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+
 host02,Brasilia2,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+
 host03,Rio_de_Janeiro,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-22.913885,-43.7261813,Country
+
 host04,Fortaleza,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-3.790649,-38.5884988,Country
+
 host05,Toronto,AGENT,127.0.0.1,Canada,Template Module ICMP Ping,43.6565353,-79.601038,Country
+
 host06,Brasilia3,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+
 host07,Brasilia4,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+
 host08,Brasilia5,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+
 host09,Brasilia6,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
+
 host10,Brasilia7,AGENT,127.0.0.1,Brazil,Template Module ICMP Ping,-15.7217175,-48.077446,Country
 `
 
